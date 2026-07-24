@@ -1,3 +1,6 @@
+Original commit history not present.
+
+Official repo of Siloed Pinto (also not containing commit history): https://github.com/pinto-org/siloed-pinto
 
 <img src="./assets/sPINTO.png" alt="sPinto logo" width="120" />
 
